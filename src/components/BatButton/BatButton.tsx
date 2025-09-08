@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import {  Pressable, Text, TextInput } from 'react-native';
+import {  Pressable, Text } from 'react-native';
 
 import { styles } from './BatButtonStyles';
 import { BatTextInput } from '../BatTextInput/BatTextInput';
